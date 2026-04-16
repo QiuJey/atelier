@@ -15,9 +15,9 @@ const NAV_ROWS = [
 ];
 
 const CURATED = [
-  { id: '1', house: 'Maison Valenté', name: 'Ivory Silk\nColumn Dress', price: '€ 2,850', image: IMAGES.curated1 },
-  { id: '2', house: 'Rondeau Atelier', name: 'Double-faced\nCashmere Coat', price: '€ 5,400', image: IMAGES.curated2 },
-  { id: '3', house: 'Léon Duchamp', name: 'Chalk Wool\nStructured Blazer', price: '€ 3,200', image: IMAGES.curated3 },
+  { id: '1', house: 'RAPHAEL', name: 'Lady with an\nErmine', price: 'Oil on Panel', image: IMAGES.curated1 },
+  { id: '2', house: 'RAPHAEL', name: 'The Sistine\nMadonna', price: 'Oil on Canvas', image: IMAGES.curated2 },
+  { id: '3', house: 'TITIAN', name: 'Portrait of a\nNoble Lady', price: 'Oil on Canvas', image: IMAGES.curated3 },
 ];
 
 export default function ProfileScreen() {

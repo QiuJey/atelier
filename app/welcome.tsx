@@ -29,7 +29,7 @@ export default function WelcomeScreen() {
         <View style={styles.ruleTop} />
         <Text style={styles.wordmark}>ATELIER</Text>
         <View style={styles.ruleBottom} />
-        <Text style={styles.tagline}>Where fashion becomes fine art.</Text>
+        <Text style={styles.tagline}>Where great art finds its devoted eye.</Text>
       </View>
 
       {/* Bottom CTAs */}

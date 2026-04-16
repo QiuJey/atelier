@@ -8,14 +8,14 @@ import { BookmarkIcon } from '../../components/TabIcons';
 import Svg, { Line } from 'react-native-svg';
 
 const SAVED_ITEMS = [
-  { id: '1', house: 'Valentino', title: 'Silk Couture Gown', subtitle: 'in Ivory Duchess', price: '€ 8,450', image: IMAGES.fashion1 },
-  { id: '2', house: 'Bottega Veneta', title: 'Intrecciato Cabat', subtitle: 'in Cervo Nappa', price: '€ 4,900', image: IMAGES.perfume },
-  { id: '3', house: 'Christian Dior', title: 'Bar Jacket, Toile', subtitle: 'Haute Couture 2024', price: '€ 12,200', image: IMAGES.fashion3 },
-  { id: '4', house: 'Hermès', title: 'Carré 90, Soie', subtitle: 'Jardins en Vol', price: '€ 440', image: IMAGES.handbag },
-  { id: '5', house: 'Chanel', title: 'Le Suit Tweed', subtitle: 'Métiers d\'Art 2025', price: '€ 16,800', image: IMAGES.handbag2 },
-  { id: '6', house: 'Loewe', title: 'Puzzle Bag, Grain', subtitle: 'in Clay Calfskin', price: '€ 2,650', image: IMAGES.fashion2 },
-  { id: '7', house: 'Brunello Cucinelli', title: 'Cashmere Overcoat', subtitle: 'in Warm Taupe', price: '€ 6,100', image: IMAGES.handbag },
-  { id: '8', house: 'The Row', title: 'Margaux Dress', subtitle: 'in Pale Ecru Silk', price: '€ 3,280', image: IMAGES.handbag2 },
+  { id: '1', house: 'Leonardo da Vinci', title: 'La Gioconda', subtitle: 'c. 1503–1519 · Oil on Poplar', price: 'Louvre Museum, Paris', image: IMAGES.fashion1 },
+  { id: '2', house: 'Titian (Tiziano)', title: 'Venus of Urbino', subtitle: '1538 · Oil on Canvas', price: 'Uffizi Gallery, Florence', image: IMAGES.perfume },
+  { id: '3', house: 'Raphael Sanzio', title: 'The Sistine Madonna', subtitle: '1512 · Oil on Canvas', price: 'Gemäldegalerie, Dresden', image: IMAGES.fashion3 },
+  { id: '4', house: 'Sandro Botticelli', title: 'Birth of Venus', subtitle: 'c. 1485 · Tempera on Panel', price: 'Uffizi Gallery, Florence', image: IMAGES.handbag },
+  { id: '5', house: 'Michelangelo', title: 'The Creation of Adam', subtitle: '1512 · Sistine Ceiling Fresco', price: 'Vatican Museums, Rome', image: IMAGES.handbag2 },
+  { id: '6', house: 'Leonardo da Vinci', title: 'Lady with an Ermine', subtitle: '1489–1490 · Oil on Panel', price: 'Czartoryski Museum, Kraków', image: IMAGES.fashion2 },
+  { id: '7', house: 'Raphael Sanzio', title: 'School of Athens', subtitle: '1509–1511 · Fresco', price: 'Vatican Museums, Rome', image: IMAGES.designer },
+  { id: '8', house: 'Sandro Botticelli', title: 'La Primavera', subtitle: 'c. 1477–1482 · Tempera on Panel', price: 'Uffizi Gallery, Florence', image: IMAGES.fashion4 },
 ];
 
 export default function SavedScreen() {

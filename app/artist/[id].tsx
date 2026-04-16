@@ -52,9 +52,9 @@ export default function ArtistProfileScreen() {
 
         {/* Identity */}
         <View style={styles.identityBlock}>
-          <Text style={styles.houseName}>Maison Lefèvre — Paris</Text>
-          <Text style={styles.designerName}>Marguerite{'\n'}<Text style={styles.designerNameItalic}>Lefèvre</Text></Text>
-          <Text style={styles.bio}>Trained at Central Saint Martins and mentored under Azzedine Alaïa, Marguerite Lefèvre redefined Parisian minimalism through drape, restraint, and the precise eloquence of silence in cloth.</Text>
+          <Text style={styles.houseName}>Raffaello Sanzio da Urbino · 1483–1520</Text>
+          <Text style={styles.designerName}>Raffaello{'\n'}<Text style={styles.designerNameItalic}>Sanzio</Text></Text>
+          <Text style={styles.bio}>Born in Urbino and trained under Pietro Perugino, Raphael arrived in Florence where the works of Leonardo and Michelangelo transformed his vision. He mastered harmony, clarity, and grace with unparalleled facility — producing in 37 years a body of work that defined the High Renaissance ideal of beauty for five centuries.</Text>
         </View>
 
         <View style={styles.rule} />
@@ -62,9 +62,9 @@ export default function ArtistProfileScreen() {
         {/* Stats */}
         <View style={styles.statsRow}>
           {[
-            { value: '47', label: 'Works' },
-            { value: '12', label: 'Seasons' },
-            { value: '1987', label: 'Est.' },
+            { value: '312', label: 'Known Works' },
+            { value: '11', label: 'Commissions' },
+            { value: '1483', label: 'Born' },
           ].map((stat, i) => (
             <React.Fragment key={stat.label}>
               {i > 0 && <View style={styles.statDivider} />}

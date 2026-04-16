@@ -7,15 +7,15 @@ import { C, IMAGES } from '../../constants/theme';
 import { SearchIcon } from '../../components/TabIcons';
 import Svg, { Path, Line } from 'react-native-svg';
 
-const FILTERS = ['All', 'Couture', 'Ready-to-Wear', 'Accessories', 'Art Objects', 'Fragrance'];
+const FILTERS = ['All', 'Paintings', 'Sculpture', 'Fresco', 'Tempera', 'Drawing'];
 
 const GRID_ITEMS = [
-  { id: '1', house: 'Valentino', name: 'Haute Couture\nSilk Column Gown', price: '€ 28,400', image: IMAGES.fashion1, tall: true },
-  { id: '2', house: 'Hermès', name: 'Birkin 30\nTogo Gold', price: '€ 12,800', image: IMAGES.perfume, tall: false },
-  { id: '3', house: 'Dior', name: 'Fine Jewellery\nRose des Vents', price: '€ 6,200', image: IMAGES.fashion2, tall: false },
-  { id: '4', house: 'Chanel', name: 'Métiers d\'Art\nTweed Jacket', price: '€ 9,650', image: IMAGES.handbag, tall: true },
-  { id: '5', house: 'Bottega Veneta', name: 'The Pouch\nIntreccio Nappa', price: '€ 3,800', image: IMAGES.fashion3, tall: false },
-  { id: '6', house: 'Loewe', name: 'Craft Prize\nCeramic Object', price: '€ 4,100', image: IMAGES.handbag2, tall: false },
+  { id: '1', house: 'Michelangelo', name: 'David\n1501–1504', price: 'Marble Sculpture', image: IMAGES.fashion1, tall: true },
+  { id: '2', house: 'Titian', name: 'Portrait of a\nVenetian Gentleman', price: 'Oil on Canvas', image: IMAGES.perfume, tall: false },
+  { id: '3', house: 'Raphael', name: 'Sistine Madonna\n1512', price: 'Oil on Canvas', image: IMAGES.fashion2, tall: false },
+  { id: '4', house: 'Botticelli', name: 'Birth of Venus\nc. 1485', price: 'Tempera on Panel', image: IMAGES.handbag, tall: true },
+  { id: '5', house: 'Leonardo da Vinci', name: 'Lady with an\nErmine, 1489', price: 'Oil on Panel', image: IMAGES.fashion3, tall: false },
+  { id: '6', house: 'Titian', name: 'Venus of Urbino\n1538', price: 'Oil on Canvas', image: IMAGES.handbag2, tall: false },
 ];
 
 export default function ExploreScreen() {
@@ -45,7 +45,7 @@ export default function ExploreScreen() {
         <View style={styles.searchWrapper}>
           <View style={styles.searchBar}>
             <SearchIcon size={16} color={C.accent} />
-            <Text style={styles.searchPlaceholder}>Search collections, maisons, objects…</Text>
+            <Text style={styles.searchPlaceholder}>Search paintings, artists, periods…</Text>
           </View>
         </View>
 

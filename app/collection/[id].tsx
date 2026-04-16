@@ -10,9 +10,9 @@ import { ArrowLeft, ArrowRight } from '../../components/TabIcons';
 import Svg, { Path, Circle, Line } from 'react-native-svg';
 
 const RELATED = [
-  { id: 'r1', title: 'Tabi Split-Toe\nAnkle Boot', price: '€ 1,290', image: IMAGES.fashion1 },
-  { id: 'r2', title: 'Replica Glam\nSlam Bag', price: '€ 3,150', image: IMAGES.fashion3 },
-  { id: 'r3', title: 'Artisanal Memory\nof…Vest', price: '€ 5,600', image: IMAGES.fashion2 },
+  { id: 'r1', title: 'Mona Lisa\n(La Gioconda)', price: 'c. 1503–1519', image: IMAGES.fashion1 },
+  { id: 'r2', title: 'The Sistine\nMadonna', price: 'c. 1512', image: IMAGES.fashion3 },
+  { id: 'r3', title: 'Lady with\nan Ermine', price: 'c. 1489–1490', image: IMAGES.fashion2 },
 ];
 
 export default function CollectionDetailScreen() {
@@ -57,23 +57,23 @@ export default function CollectionDetailScreen() {
 
         {/* Content */}
         <View style={styles.content}>
-          <Text style={styles.houseName}>Maison Margiela</Text>
-          <Text style={styles.pieceTitle}>Artisanal Deconstructed{'\n'}<Text style={styles.pieceTitleItalic}>Oversized Wool Coat</Text></Text>
-          <Text style={styles.editionMeta}>Haute Couture — S/S 2024 · Edition 3 of 12</Text>
+          <Text style={styles.houseName}>Sandro Botticelli</Text>
+          <Text style={styles.pieceTitle}>La nascita di Venere{'\n'}<Text style={styles.pieceTitleItalic}>(Birth of Venus)</Text></Text>
+          <Text style={styles.editionMeta}>c. 1484–1486 · Tempera on Canvas · 172.5 × 278.9 cm</Text>
 
           <View style={styles.priceRow}>
-            <Text style={styles.price}>€ 18,400</Text>
-            <Text style={styles.priceNote}>Excl. duties</Text>
+            <Text style={styles.price}>Uffizi Gallery</Text>
+            <Text style={styles.priceNote}>Florence, Italy</Text>
           </View>
 
           <View style={styles.divider} />
 
           <Text style={styles.description}>
-            A study in deliberate imperfection, this coat distills Martin Margiela's seminal deconstruction philosophy into a single, commanding silhouette. Raw-edge lapels expose the interlining as architectural detail; hand-basted tacking stitches trace the garment's assembly in ivory thread. Crafted from a double-faced virgin wool blend sourced from Lessona, Piedmont — woven to a width no longer in commercial production.
+            Commissioned by the Medici family, this tempera on canvas is one of the most celebrated works of the Early Italian Renaissance. Venus emerges fully formed from the sea on a shell, driven ashore by Zephyrus and Aura. Her pose echoes the classical Venus Pudica, yet Botticelli imbues her with an otherworldly elegance — elongated proportions, golden cascading hair, and a gaze of serene melancholy that defies any singular interpretation.
           </Text>
 
-          {/* More by this house */}
-          <Text style={styles.moreLabel}>More by this House</Text>
+          {/* More by this artist */}
+          <Text style={styles.moreLabel}>More by this Artist</Text>
           <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -28 }} contentContainerStyle={{ paddingHorizontal: 28, gap: 10 }}>
             {RELATED.map((item) => (
               <TouchableOpacity key={item.id} style={{ width: 108 }}>
@@ -86,7 +86,7 @@ export default function CollectionDetailScreen() {
 
           {/* Reserve CTA */}
           <TouchableOpacity style={styles.reserveBtn}>
-            <Text style={styles.reserveBtnText}>Reserve This Piece</Text>
+            <Text style={styles.reserveBtnText}>Enquire About This Work</Text>
             <ArrowRight color={C.accent} size={16} />
           </TouchableOpacity>
         </View>

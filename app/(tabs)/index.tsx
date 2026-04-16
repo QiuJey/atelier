@@ -11,15 +11,15 @@ import { C, IMAGES } from '../../constants/theme';
 import Svg, { Path } from 'react-native-svg';
 
 const ARRIVALS = [
-  { id: '1', house: 'LORO PIANA', title: 'Cashmere Field Coat', price: '€ 4,850', image: IMAGES.fashion1 },
-  { id: '2', house: 'THE ROW', title: 'Margaux Silk Blouse', price: '€ 1,290', image: IMAGES.fashion2 },
-  { id: '3', house: 'LOEWE', title: 'Puzzle Fold Tote', price: '€ 2,100', image: IMAGES.fashion3 },
+  { id: '1', house: 'LEONARDO DA VINCI', title: 'La Gioconda\n(Mona Lisa)', price: 'c. 1503–1519', image: IMAGES.fashion1 },
+  { id: '2', house: 'RAFFAELLO SANZIO', title: 'Lady with an\nErmine', price: 'c. 1489–1490', image: IMAGES.fashion2 },
+  { id: '3', house: 'SANDRO BOTTICELLI', title: 'Birth of Venus\n(Detail)', price: 'c. 1484–1486', image: IMAGES.fashion3 },
 ];
 
 const CURATED = [
-  { id: '1', label: 'DESIGNER PROFILE', title: "Jonathan Anderson's\nQuiet Revolution", meta: 'How Loewe became the decade\'s most important house.', image: IMAGES.designer, routeId: 'anderson' },
-  { id: '2', label: 'COLLECTION EDIT', title: 'The Return of\nSculpted Knitwear', meta: '18 pieces across 6 houses, selected by our editors.', image: IMAGES.fashion1, routeId: 'knitwear' },
-  { id: '3', label: 'ART × FASHION', title: 'When the Gallery\nEnters the Wardrobe', meta: 'Collaborations bridging contemporary art and luxury craft.', image: IMAGES.fashion3, routeId: 'art-fashion' },
+  { id: '1', label: 'ARTIST PROFILE', title: "Raphael's Divine\nHarmony", meta: 'The sacred geometry and proportion concealed within the School of Athens.', image: IMAGES.designer, routeId: 'raphael' },
+  { id: '2', label: 'COLLECTION STUDY', title: 'The Florentine\nMasters of Light', meta: '12 masterworks across 4 centuries, selected by our curators.', image: IMAGES.fashion1, routeId: 'florentine' },
+  { id: '3', label: 'TECHNIQUE STUDY', title: 'When Pigment\nBecame Eternal', meta: 'How Leonardo perfected sfumato — the technique that changed painting forever.', image: IMAGES.fashion3, routeId: 'sfumato' },
 ];
 
 export default function HomeScreen() {
@@ -46,9 +46,9 @@ export default function HomeScreen() {
         </View>
         {/* Editorial content */}
         <View style={styles.heroContent}>
-          <Text style={styles.heroLabel}>EDITORIAL · SPRING 2025</Text>
-          <Text style={styles.heroHeadline}>The Architecture{'\n'}<Text style={styles.heroHeadlineItalic}>of Restraint</Text></Text>
-          <Text style={styles.heroSubhead}>A journey through minimalism's most radical expressions — from Loewe to Jil Sander.</Text>
+          <Text style={styles.heroLabel}>EXHIBITION · RENAISSANCE MASTERS</Text>
+          <Text style={styles.heroHeadline}>The Art of{'\n'}<Text style={styles.heroHeadlineItalic}>Divine Proportion</Text></Text>
+          <Text style={styles.heroSubhead}>A journey through the eternal masterworks of Leonardo, Raphael, and Michelangelo — the triumvirate who redefined beauty.</Text>
           <View style={styles.heroCTARow}>
             <TouchableOpacity>
               <Text style={styles.heroCTA}>Read Feature</Text>
@@ -100,14 +100,14 @@ export default function HomeScreen() {
               locations={[0.5, 1.0]}
               style={StyleSheet.absoluteFill}
             />
-            <Text style={styles.featuredImageHouse}>MAISON MARGIELA</Text>
+            <Text style={styles.featuredImageHouse}>LEONARDO DA VINCI · MILAN, c. 1495</Text>
           </View>
         </TouchableOpacity>
         <View style={styles.featuredContent}>
-          <Text style={styles.featuredTitle}>Anonymity as{'\n'}<Text style={styles.featuredTitleItalic}>Authorship</Text></Text>
-          <Text style={styles.featuredDesc}>Glenn Martens continues the house's radical refusal of the decorative, presenting a collection where garments question their own existence.</Text>
-          <TouchableOpacity onPress={() => router.push('/artist/margiela')}>
-            <Text style={styles.featuredCTA}>Explore House</Text>
+          <Text style={styles.featuredTitle}>The Last Supper —{'\n'}<Text style={styles.featuredTitleItalic}>A Spatial Revelation</Text></Text>
+          <Text style={styles.featuredDesc}>Painted directly onto the refectory wall of Santa Maria delle Grazie, Leonardo's composition captures the precise instant of divine revelation — twelve apostles frozen in eternal drama.</Text>
+          <TouchableOpacity onPress={() => router.push('/artist/leonardo')}>
+            <Text style={styles.featuredCTA}>Explore Artist</Text>
           </TouchableOpacity>
         </View>
       </View>
